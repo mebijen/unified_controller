@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ROS
+build/
+devel/
+install/
+log/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
