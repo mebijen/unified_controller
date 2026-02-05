@@ -1,0 +1,5 @@
+pygame
+pyserial
+python-can
+adafruit-circuitpython-bno08x
+matplotlib
